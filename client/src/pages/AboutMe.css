@@ -28,7 +28,6 @@
   margin: 8px 0;
 }
 
-
 /* 📱 Mobile View */
 @media (max-width: 600px) {
   .about-container {
@@ -51,9 +50,40 @@
   .about-container p,
   .about-container li {
     font-size: 15px;
+    line-height: 1.6;
   }
 
   .about-container ul {
     padding-left: 15px;
+  }
+}
+
+/* 💻 Tablet View */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .about-container {
+    margin: 30px 20px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .about-container h1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .about-container h2 {
+    font-size: 1.4rem;
+    margin-top: 25px;
+  }
+
+  .about-container p,
+  .about-container li {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .about-container ul {
+    padding-left: 18px;
   }
 }

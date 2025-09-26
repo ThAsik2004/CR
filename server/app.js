@@ -1,27 +1,34 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
+require("dotenv").config();
 
 const app = express();
+
+// ✅ Middlewares
 app.use(cors());
 app.use(express.json());
 
 // ✅ Import Routes
 const authRoutes = require("./routes/auth");
 const productRoutes = require("./routes/productRoutes");
+const paymentRoutes = require("./routes/paymentRoutes");
+const orderRoutes = require("./routes/orderRoutes");
 
 // ✅ Use Routes
-app.use("/api", authRoutes); // /signup, /login
-app.use("/api/products", productRoutes); // all product APIs
+app.use("/api/auth", authRoutes);
+app.use("/api/products", productRoutes);
+app.use("/api/payment", paymentRoutes);
+app.use("/api/orders", orderRoutes);
 
 // ✅ Test route
 app.get("/", (req, res) => {
-  res.send("Hello from backend!");
+  res.send("✅ Backend Running Successfully!");
 });
 
-// ✅ MongoDB connect
+// ✅ Connect MongoDB
 mongoose
-  .connect("mongodb://127.0.0.1:27017/clothing-db", {
+  .connect(process.env.MONGO_URI || "mongodb://127.0.0.1:27017/clothing-db", {
     useNewUrlParser: true,
     useUnifiedTopology: true,
   })

@@ -1,4 +1,8 @@
 /* 🔼 Hero Banner */
+.home-container{
+  margin-top: 40px;
+}
+
 .hero-banner {
   margin: 20px auto;
   max-width: 100%;
@@ -18,7 +22,7 @@
   padding: 20px;
   background: #f7f7f7;
   border-radius: 12px;
-  margin-top: 30px;
+  margin-top: -30px;
 }
 
 .product-list {
@@ -165,13 +169,15 @@
 
   .button-group {
     flex-direction: column;
-    gap: 15px;
-    margin-top: 20px;
+    gap: 12px;
+    margin-top: 15px;
   }
 
   .auth-link-btn {
-    width: 100%;
-    border-radius: 0;
+    width: 90%;          /* 🔹 little smaller width */
+    border-radius: 6px;  /* 🔹 small curve */
+    font-size: 14px;     /* 🔹 reduced font size */
+    padding: 8px 12px;   /* 🔹 reduced height */
   }
 }
 
@@ -200,5 +206,211 @@
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
+  }
+}
+
+
+
+
+
+
+/* 🏢 Franchise Banner (Modern WhatsApp Style) */
+.franchise-banner {
+  background: linear-gradient(135deg, #25d366, #128c7e); /* WhatsApp Gradient */
+  color: white;
+  text-align: center;
+  padding: 60px 25px;
+  border-radius: 16px;
+  margin: 50px 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circles for stylish background */
+.franchise-banner::before,
+.franchise-banner::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 0;
+}
+
+.franchise-banner::before {
+  width: 200px;
+  height: 200px;
+  top: -60px;
+  left: -60px;
+}
+
+.franchise-banner::after {
+  width: 150px;
+  height: 150px;
+  bottom: -50px;
+  right: -50px;
+}
+
+.franchise-banner h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.franchise-banner p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+/* WhatsApp Button */
+.franchise-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  color: #25d366;
+  padding: 14px 35px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* Hover Effect */
+.franchise-btn:hover {
+  background: #e0f7ec;
+  color: #128c7e;
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 📱 Mobile View */
+@media (max-width: 768px) {
+  .franchise-banner {
+    padding: 40px 20px;
+    margin: 30px 0;
+    border-radius: 12px;
+  }
+
+  .franchise-banner h2 {
+    font-size: 22px;
+  }
+
+  .franchise-banner p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .franchise-btn {
+    font-size: 16px;
+    padding: 12px 25px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .franchise-banner {
+    padding: 30px 15px;
+  }
+
+  .franchise-banner h2 {
+    font-size: 20px;
+  }
+
+  .franchise-banner p {
+    font-size: 14px;
+  }
+
+  .franchise-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 0;
+    font-size: 16px;
+  }
+}
+
+
+/* 🌿 Cotton Quality Section */
+.cotton-quality {
+  background: linear-gradient(135deg, #f4fff4, #ffffff);
+  padding: 80px 40px;
+  border-radius: 20px;
+  margin: 60px 0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.cotton-quality:hover {
+  transform: translateY(-5px);
+}
+
+.cotton-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cotton-img {
+  width: 420px;
+  height: 320px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.cotton-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.cotton-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.cotton-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #1b5e20; /* Dark Green */
+  font-weight: bold;
+}
+
+.cotton-text p {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.8;
+}
+
+/* 📱 Mobile View */
+@media (max-width: 768px) {
+  .cotton-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .cotton-img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+  }
+
+  .cotton-text h2 {
+    font-size: 26px;
+  }
+
+  .cotton-text p {
+    font-size: 16px;
   }
 }

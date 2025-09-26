@@ -8,12 +8,9 @@ import Slider from 'react-slick';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
-
-
-
 function Home() {
   const bannerImages = [
-    "/images/Banner.jpg",
+    "/images/Banner4.jpg",
     "/images/Banner2.jpg",
     "/images/Banner3.jpg"
   ];
@@ -49,7 +46,7 @@ function Home() {
           <div className="product-card">
             <img src={tshirt} alt="T-Shirt" />
             <h3>Cool T-Shirt</h3>
-            <p>₹4S99</p>
+            <p>₹499</p>
           </div>
           <div className="product-card">
             <img src={shirt} alt="Dress" />
@@ -65,25 +62,38 @@ function Home() {
       </section>
 
 
-  
+      {/* 🌿 Pure Cotton Quality Section */}
+      <section className="cotton-quality">
+        <div className="cotton-content">
+          <img src="/images/cotton.png" alt="Pure Cotton" className="cotton-img" />
+          <div className="cotton-text">
+            <h2>🌿 100% Pure Cotton</h2>
+            <p>
+              Experience the comfort of <strong>premium cotton</strong>.
+              Our fabrics are <em>soft, breathable, and eco-friendly</em> –
+              perfect for every season.
+            </p>
+            <p>✅ Skin Friendly | ✅ Long Lasting | ✅ Sustainable</p>
+          </div>
+        </div>
+      </section>
 
 
-      {/* 🔽 New Hero Banner at Bottom */}
+      {/* 🔽 New Hero Banner at Bottom
       <div className="cta-banner-container">
         <img src={logo} alt="Contact Us Banner" className="cta-banner" />
 
         <a
-          href="https://wa.me/919876543210"  // 🔁 Replace with your number
+          href="https://wa.me/919990343478"
           target="_blank"
           rel="noopener noreferrer"
           className="cta-whatsapp-btn"
         >
           💬 Chat with us on WhatsApp
         </a>
-      </div>
+      </div> */}
 
-
-          {/* 🔐 Login / Sign Up Buttons Section */}
+      {/* 🔐 Login / Sign Up Buttons Section */}
       <section className="home-auth-buttons">
         <h2 className="hd">🔐 Access Your Account</h2>
         <div className="button-group">
@@ -92,8 +102,27 @@ function Home() {
         </div>
       </section>
 
+
+      {/* 🏢 Franchise Enquiry Banner (WhatsApp Style) */}
+      <section className="franchise-banner">
+        <h2>💼 Franchise Enquiry</h2>
+        <p>Start your own clothing franchise with us and grow together!</p>
+        <a
+          href="https://wa.me/919990343478?text=Hi%20I%20am%20interested%20in%20franchise%20enquiry"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="franchise-btn"
+        >
+          💬 Enquire Now on WhatsApp
+        </a>
+      </section>
+
+
     </div>
+
+
   );
+
 }
 
 export default Home;

@@ -61,8 +61,6 @@
   opacity: 0.9;
 }
 
-
-
 /* 📱 Mobile View */
 @media (max-width: 600px) {
   .contact-container {
@@ -92,5 +90,35 @@
     font-size: 14px;
     padding: 12px;
     border-radius: 6px;
+  }
+}
+
+/* 💻 Tablet View */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .contact-container {
+    margin: 30px 20px;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .contact-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .contact-container p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .contact-links {
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .contact-btn {
+    font-size: 15px;
+    padding: 10px 18px;
+    border-radius: 7px;
   }
 }
